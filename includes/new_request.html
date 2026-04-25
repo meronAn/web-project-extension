@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,11 +22,13 @@
     </div>
   </header>
 
-   <nav class="nav">
+  <nav class="nav">
     <a class="nav-link" href="../index.html">דף הבית</a>
     <a class="nav-link" href="students.html">סטודנטים במעקב</a>
-    <a class="nav-link" href="new_request.html">קביעת פגישת</a>
+    <a class="nav-link nav-link-active" href="new_request.html">קביעת פגישת</a>
     <a class="nav-link" href="meetings.html">פגישות והתראות</a>
+    <a class="nav-link" href="dashboard.html">דשבורד התקדמות</a>
+    <a class="nav-link" href="reports.html">דוחות וסטטיסטיקות</a>
   </nav>
 
   <hr class="divider" />
@@ -59,15 +62,14 @@
 
           <div class="form-row">
             <label>מספר מזהה (9 ספרות)</label>
-            <input id="personId" name="personId" type="text" maxlength="9"
-                   placeholder="123456789" pattern="^[0-9]{9}$" />
+            <input id="personId" name="personId" type="text" maxlength="9" placeholder="123456789"
+              pattern="^[0-9]{9}$" />
             <div class="text-error" id="idError"></div>
           </div>
 
           <div class="form-row">
             <label>טלפון</label>
-            <input id="contactPhone" name="contactPhone" type="tel"
-                   placeholder="0501234567" />
+            <input id="contactPhone" name="contactPhone" type="tel" placeholder="0501234567" />
             <div class="text-error" id="phoneError"></div>
           </div>
 
@@ -91,9 +93,8 @@
 
           <div class="form-row">
             <label>פירוט</label>
-            <textarea id="meetingDetails" name="meetingDetails"
-                      rows="5"
-                      placeholder="תיאור קצר של מטרת הפגישה"></textarea>
+            <textarea id="meetingDetails" name="meetingDetails" rows="5"
+              placeholder="תיאור קצר של מטרת הפגישה"></textarea>
             <div class="text-error" id="detailsError"></div>
           </div>
 
@@ -125,4 +126,5 @@
 
   <script src="../JS/meeting.js"></script>
 </body>
+
 </html>

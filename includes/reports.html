@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIVU – דוחות וסטטיסטיקות</title>
+  <link rel="stylesheet" href="../css/site.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+
+<body class="page">
+
+  <header class="header">
+    <div class="header-links">
+      <a href="#" title="טרם מומש בפרויקט">שלום אורח/ת</a>
+      <a href="#" title="טרם מומש בפרויקט">התחברות</a>
+    </div>
+    <div class="brand">
+      <span class="brand-name">LIVU</span>
+      <span class="brand-sub">מערכת ליווי אקדמי</span>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a class="nav-link" href="../index.html">דף הבית</a>
+    <a class="nav-link" href="students.html">סטודנטים במעקב</a>
+    <a class="nav-link" href="new_request.html">קביעת פגישת</a>
+    <a class="nav-link" href="meetings.html">פגישות והתראות</a>
+    <a class="nav-link" href="dashboard.html">דשבורד התקדמות</a>
+    <a class="nav-link nav-link-active" href="reports.html">דוחות וסטטיסטיקות</a>
+  </nav>
+
+  <hr class="divider" />
+
+  <div class="layout">
+    <main class="main">
+
+      <section class="box">
+        <h1 class="box-title">דוחות וסטטיסטיקות</h1>
+        <p class="help">
+          מסך זה מציג תמונת מצב כללית על תהליך הליווי: כמות פגישות, משימות שהושלמו,
+          פניות פתוחות וסטטוסים מרכזיים.
+        </p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">מדדים מרכזיים</h2>
+
+        <div class="reports-cards">
+          <div class="report-card">
+            <span class="report-number">18</span>
+            <span class="report-label">פגישות שבוצעו</span>
+          </div>
+
+          <div class="report-card">
+            <span class="report-number">12</span>
+            <span class="report-label">משימות שהושלמו</span>
+          </div>
+
+          <div class="report-card">
+            <span class="report-number">5</span>
+            <span class="report-label">פניות פתוחות</span>
+          </div>
+
+          <div class="report-card">
+            <span class="report-number">7</span>
+            <span class="report-label">סטודנטים פעילים</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">סיכום חודשי</h2>
+
+        <div class="form-actions">
+          <button id="toggleTableBtn" class="btn btn-secondary" type="button">הצג/הסתר טבלה</button>
+          <button id="highlightDataBtn" class="btn btn-primary" type="button">הדגש נתונים מרכזיים</button>
+        </div>
+
+        <table class="table" id="reportsTable" aria-label="טבלת דוחות חודשיים">
+          <thead>
+            <tr>
+              <th>חודש</th>
+              <th>פגישות</th>
+              <th>משימות שהושלמו</th>
+              <th>פניות חדשות</th>
+              <th>סטטוס כללי</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ינואר</td>
+              <td>6</td>
+              <td>9</td>
+              <td>3</td>
+              <td><span class="tag">יציב</span></td>
+            </tr>
+            <tr>
+              <td>פברואר</td>
+              <td>8</td>
+              <td>12</td>
+              <td>4</td>
+              <td><span class="tag">שיפור</span></td>
+            </tr>
+            <tr>
+              <td>מרץ</td>
+              <td>4</td>
+              <td>7</td>
+              <td>2</td>
+              <td><span class="tag">במעקב</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p id="reportsMessage" class="msg">הנתונים מוצגים לפי סיכום חודשי לדוגמה.</p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">פילוח מצב סטודנטים</h2>
+
+        <div class="status-bars">
+          <div class="status-row">
+            <span class="status-name">במעקב פעיל</span>
+            <div class="status-bar">
+              <div class="status-fill fill-active"></div>
+            </div>
+            <span class="status-value">7</span>
+          </div>
+
+          <div class="status-row">
+            <span class="status-name">ממתינים למסמכים</span>
+            <div class="status-bar">
+              <div class="status-fill fill-waiting"></div>
+            </div>
+            <span class="status-value">3</span>
+          </div>
+
+          <div class="status-row">
+            <span class="status-name">הושלם טיפול</span>
+            <div class="status-bar">
+              <div class="status-fill fill-done"></div>
+            </div>
+            <span class="status-value">5</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="aside">
+      <section class="box">
+        <h2 class="box-title">פעולות מהירות</h2>
+        <p class="help">אפשר לעבור בין תצוגת נתונים רגילה לבין תצוגה מודגשת.</p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">סטטוס מערכת</h2>
+        <p class="help" id="systemStatusText">תצוגת הנתונים במצב רגיל.</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p class="footer-text">© מערכת ליווי אקדמי — פרויקט תכנות Web</p>
+  </footer>
+
+  <script src="../JS/reports.js"></script>
+</body>
+</html>

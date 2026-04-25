@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIVU – דשבורד התקדמות</title>
+  <link rel="stylesheet" href="../css/site.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+
+<body class="page">
+
+  <header class="header">
+    <div class="header-links">
+      <a href="#" title="טרם מומש בפרויקט">שלום אורח/ת</a>
+      <a href="#" title="טרם מומש בפרויקט">התחברות</a>
+    </div>
+    <div class="brand">
+      <span class="brand-name">LIVU</span>
+      <span class="brand-sub">מערכת ליווי אקדמי</span>
+    </div>
+  </header>
+
+  <nav class="nav">
+   <a class="nav-link" href="../index.html">דף הבית</a>
+   <a class="nav-link" href="students.html">סטודנטים במעקב</a>
+   <a class="nav-link" href="new_request.html">קביעת פגישת</a>
+   <a class="nav-link" href="meetings.html">פגישות והתראות</a>
+   <a class="nav-link nav-link-active" href="dashboard.html">דשבורד התקדמות</a>
+   <a class="nav-link" href="reports.html">דוחות וסטטיסטיקות</a>
+</nav>
+
+  <hr class="divider" />
+
+  <div class="layout">
+    <main class="main">
+
+      <section class="box">
+        <h1 class="box-title">דשבורד התקדמות סטודנט</h1>
+        <p class="help">
+          מסך זה מציג תמונת מצב מרוכזת של תהליך הליווי: משימות פתוחות, פגישות קרובות,
+          התראות וסטטוס התקדמות כללי.
+        </p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">התקדמות משימות</h2>
+
+        <div class="progress-wrapper">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <p class="help">אחוז התקדמות: <strong id="progressText">0%</strong></p>
+        </div>
+
+        <div class="dashboard-task-list">
+          <div class="dashboard-task-item">
+            <div>
+              <h3 class="task-title">שיחת פתיחה עם הסטודנט/ית</h3>
+              <p class="help">מיפוי צרכים אישיים ואקדמיים</p>
+            </div>
+            <button class="btn btn-primary task-btn" type="button">סמן כהושלם</button>
+          </div>
+
+          <div class="dashboard-task-item">
+            <div>
+              <h3 class="task-title">עדכון תוכנית ליווי</h3>
+              <p class="help">התאמת היעדים להמשך התהליך</p>
+            </div>
+            <button class="btn btn-primary task-btn" type="button">סמן כהושלם</button>
+          </div>
+
+          <div class="dashboard-task-item">
+            <div>
+              <h3 class="task-title">בדיקת סטטוס התאמות</h3>
+              <p class="help">מעקב אחר אישורים ומסמכים חסרים</p>
+            </div>
+            <button class="btn btn-primary task-btn" type="button">סמן כהושלם</button>
+          </div>
+
+          <div class="dashboard-task-item">
+            <div>
+              <h3 class="task-title">תיאום תגבור לימודי</h3>
+              <p class="help">יצירת קשר עם הגורם הרלוונטי</p>
+            </div>
+            <button class="btn btn-primary task-btn" type="button">סמן כהושלם</button>
+          </div>
+        </div>
+
+        <p id="statusMessage" class="msg">טרם הושלמו משימות.</p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">פגישות קרובות</h2>
+
+        <table class="table" aria-label="טבלת פגישות קרובות">
+          <thead>
+            <tr>
+              <th>תאריך</th>
+              <th>שעה</th>
+              <th>סוג פגישה</th>
+              <th>סטטוס</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>22/04</td>
+              <td>09:30</td>
+              <td>שיחת מעקב</td>
+              <td><span class="tag">מתוכננת</span></td>
+            </tr>
+            <tr>
+              <td>24/04</td>
+              <td>13:00</td>
+              <td>בדיקת מסמכים</td>
+              <td><span class="tag">ממתינה</span></td>
+            </tr>
+            <tr>
+              <td>27/04</td>
+              <td>11:15</td>
+              <td>פגישת סיכום</td>
+              <td><span class="tag">נקבעה</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">התראות פעילות</h2>
+
+        <div class="form-actions">
+          <button id="highlightAlertsBtn" class="btn btn-secondary" type="button">הדגש התראות</button>
+        </div>
+
+        <div id="dashboardAlerts" class="msg">
+          <p>נותרו 4 משימות פתוחות לסטודנט/ית.</p>
+          <p>חסר אישור אחד עבור התאמות במבחן.</p>
+          <p>פגישה קרובה נקבעה ליום שלישי בשעה 13:00.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="aside">
+      <section class="box">
+        <h2 class="box-title">סיכום מהיר</h2>
+        <p class="help"><strong>משימות:</strong> 4</p>
+        <p class="help"><strong>פגישות קרובות:</strong> 3</p>
+        <p class="help"><strong>התראות:</strong> 3</p>
+      </section>
+
+      <section class="box">
+        <h2 class="box-title">סטטוס כללי</h2>
+        <p class="help" id="overallStatus">תהליך הליווי נמצא במעקב פעיל.</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p class="footer-text">© מערכת ליווי אקדמי — פרויקט תכנות Web</p>
+  </footer>
+
+  <script src="../JS/dashboard.js"></script>
+</body>
+</html>
