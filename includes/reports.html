@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LIVU – דוחות וסטטיסטיקות</title>
+
   <link rel="stylesheet" href="../css/site.css" />
   <link rel="stylesheet" href="../css/pages.css" />
 </head>
@@ -15,6 +16,7 @@
       <a href="#" title="טרם מומש בפרויקט">שלום אורח/ת</a>
       <a href="#" title="טרם מומש בפרויקט">התחברות</a>
     </div>
+
     <div class="brand">
       <span class="brand-name">LIVU</span>
       <span class="brand-sub">מערכת ליווי אקדמי</span>
@@ -24,7 +26,7 @@
   <nav class="nav">
     <a class="nav-link" href="../index.html">דף הבית</a>
     <a class="nav-link" href="students.html">סטודנטים במעקב</a>
-    <a class="nav-link" href="new_request.html">קביעת פגישת</a>
+    <a class="nav-link" href="new_request.html">קביעת פגישה</a>
     <a class="nav-link" href="meetings.html">פגישות והתראות</a>
     <a class="nav-link" href="dashboard.html">דשבורד התקדמות</a>
     <a class="nav-link nav-link-active" href="reports.html">דוחות וסטטיסטיקות</a>
@@ -74,7 +76,14 @@
 
         <div class="form-actions">
           <button id="toggleTableBtn" class="btn btn-secondary" type="button">הצג/הסתר טבלה</button>
-          <button id="highlightDataBtn" class="btn btn-primary" type="button">הדגש נתונים מרכזיים</button>
+          <button id="highlightDataBtn" class="btn btn-primary" type="button">הדגש נתונים חשובים</button>
+
+          <select id="statusFilter" class="input" aria-label="סינון לפי סטטוס">
+            <option value="all">כל הסטטוסים</option>
+            <option value="יציב">יציב</option>
+            <option value="שיפור">שיפור</option>
+            <option value="במעקב">במעקב</option>
+          </select>
         </div>
 
         <table class="table" id="reportsTable" aria-label="טבלת דוחות חודשיים">
@@ -87,6 +96,7 @@
               <th>סטטוס כללי</th>
             </tr>
           </thead>
+
           <tbody>
             <tr>
               <td>ינואר</td>
@@ -95,6 +105,7 @@
               <td>3</td>
               <td><span class="tag">יציב</span></td>
             </tr>
+
             <tr>
               <td>פברואר</td>
               <td>8</td>
@@ -102,6 +113,7 @@
               <td>4</td>
               <td><span class="tag">שיפור</span></td>
             </tr>
+
             <tr>
               <td>מרץ</td>
               <td>4</td>
@@ -113,6 +125,7 @@
         </table>
 
         <p id="reportsMessage" class="msg">הנתונים מוצגים לפי סיכום חודשי לדוגמה.</p>
+        <p id="summaryText" class="msg">הסיכום יחושב אוטומטית.</p>
       </section>
 
       <section class="box">
@@ -150,7 +163,7 @@
     <aside class="aside">
       <section class="box">
         <h2 class="box-title">פעולות מהירות</h2>
-        <p class="help">אפשר לעבור בין תצוגת נתונים רגילה לבין תצוגה מודגשת.</p>
+        <p class="help">אפשר לסנן נתונים, להסתיר את הטבלה או להדגיש נתונים חשובים.</p>
       </section>
 
       <section class="box">

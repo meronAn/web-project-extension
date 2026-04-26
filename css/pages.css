@@ -200,3 +200,55 @@
     grid-template-columns: 1fr;
   }
 }
+.hidden-table {
+  display: none;
+}
+
+.important-row {
+  background-color: #fff3cd;
+  font-weight: bold;
+}
+
+.report-card-highlight {
+  transform: scale(1.04);
+  border: 2px solid #4f46e5;
+}
+
+/* =========================
+   Reports page interactions
+========================= */
+
+.hidden-table,
+.hidden-row {
+  display: none;
+}
+
+.report-card-highlight {
+  transform: scale(1.05);
+  border: 2px solid #4f46e5;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.18);
+  transition: 0.3s ease;
+}
+
+.important-row {
+  background-color: #fff3cd;
+  font-weight: bold;
+}
+
+.input {
+  padding: 10px 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  font-family: inherit;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+#summaryText {
+  font-weight: bold;
+}
